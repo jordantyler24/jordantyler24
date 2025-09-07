@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Hi, I'm Jordan
 
-<!--
-**jordantyler24/jordantyler24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a hands-on developer who builds tools that solve real-world problems—especially for students, advocates, and anyone navigating complex systems.
 
-Here are some ideas to get you started:
+## 🧰 Skills
+- HTML, CSS, JavaScript
+- Git, VS Code, GitHub
+- TronWeb, blockchain APIs
+- Troubleshooting & system strategy
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- **Student Benefit Eligibility Checker**  
+  A browser-based tool to help students understand SNAP exemptions.  
+  [View on GitHub](https://github.com/jordantyler24/student-benefit-checker)
+
+- **Tron Wallet Balance Viewer**  
+  A Node.js script using TronWeb to check TRX and USDT balances.  
+  [View on GitHub](https://github.com/jordantyler24/tron-wallet-viewer)
+
+## 🎯 Interests
+- Blockchain utilities
+- Student advocacy tech
+- Efficient study tools
+- Legal logic & policy automation
+
+## 📬 Let's Connect
+I’m always open to freelance gigs, collaborations, or just nerding out over smart tools.  
+Feel free to reach out or explore my repos!## Hi
+
+- 👯 I’m looking to collaborate on how to write code for trading. 
+- 🤔 I’m looking for help with anything on the tron network
