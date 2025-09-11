@@ -8,14 +8,9 @@ I'm a hands-on developer who builds tools that solve real-world problems—espec
 - TronWeb, blockchain APIs
 - Troubleshooting & system strategy
 
-## 🚀 Projects
-- **Student Benefit Eligibility Checker**  
-  A browser-based tool to help students understand SNAP exemptions.  
-  [View on GitHub](https://github.com/jordantyler24/student-benefit-checker)
-
 - **Tron Wallet Balance Viewer**  
   A Node.js script using TronWeb to check TRX and USDT balances.  
-  [View on GitHub](https://github.com/jordantyler24/tron-wallet-viewer)
+  [View on GitHub](https://github.com/jordantyler24/Tron-Wallet-Checker)
 
 ## 🎯 Interests
 - Blockchain utilities
